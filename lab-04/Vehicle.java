@@ -1,0 +1,36 @@
+public class Vehicle {
+    private String plate;
+    private int seats;
+    boolean luxury;
+    public Vehicle(String plate, int seats, boolean luxury){
+        this.plate = plate;
+        this.seats = (seats < 1) ? 1 : seats;
+        this.luxury = luxury;
+    }
+    public Vehicle(String plate, int seats) {
+        this(plate, seats, false);
+    }
+
+    public Vehicle(String plate) {
+        this(plate, 4, false);
+    }
+
+    public String getPlate() {
+        return this.plate;
+    }
+    public boolean isLuxury() {
+        return this.luxury;
+    }
+    public int getSeats() {
+        return this.seats;
+    }
+
+    public String toString() {
+        return String.format("%s (%d seater%s)", this.plate, this.seats,
+                             this.luxury ? ", luxury" : "");
+    }
+
+    public boolean equals(Vehicle other) {
+        return this.plate.equals(other.getPlate());
+    }
+}
