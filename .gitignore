@@ -1,0 +1,10 @@
+*.class
+*.jar
+*.tgz
+*.tar.gz
+*.log
+.DS_Store
+.env
+.env.*
+driver.csv
+rider.csv
